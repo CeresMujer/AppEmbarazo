@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🤰 Mi Vínculo Prenatal</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <h1 id="app-title">Mi Vínculo Prenatal</h1>
+        <p id="current-date">Hoy: Lunes, 1 de Enero</p>
+    </header>
+
+    <main id="app-container">
+        <section id="diario-section" class="app-screen active">
+            <h2>✨ Diario Gestacional y Emociones</h2>
+            <div class="card">
+                <h3>¿Qué emoción te sorprendió hoy?</h3>
+                <textarea id="emocion-input" placeholder="Escribe aquí..."></textarea>
+            </div>
+            <div class="card">
+                <h3>Sueños de la Noche</h3>
+                <textarea id="sueños-input" placeholder="Describe tu sueño y reflexiona sobre los símbolos..."></textarea>
+            </div>
+            <button class="save-btn">Guardar Entrada</button>
+            <p class="nota-guardado">Se guardó la entrada del día.</p>
+        </section>
+
+        <section id="actividad-section" class="app-screen">
+            <h2 id="actividad-titulo">🧘 Yoga Prenatal (Sábado)</h2>
+            <div class="card activity-card">
+                <h3>Respiración 4-6-8</h3>
+                <p>Guía de audio de 5 minutos para la calma.</p>
+                <a href="https://www.youtube.com/watch?v=0h6kX3T90V4" target="_blank" class="play-btn button-link">
+                    <i class="material-icons">play_arrow</i> Iniciar
+                </a>
+            </div>
+            <div class="card activity-card">
+                <h3>Visualización "Viva Vivaldi"</h3>
+                <p>Escucha y visualiza. 🎶 (15 min)</p>
+                <a href="https://www.youtube.com/watch?v=iPVVkAXrq3s" target="_blank" class="read-btn button-link">
+                    <i class="material-icons">music_note</i> Escuchar Vivaldi
+                </a>
+            </div>
+            <div class="card activity-card">
+                <h3>Yoga Suave</h3>
+                <p>Rutina de apertura de cadera (Ver guía).</p>
+                <a href="https://www.youtube.com/watch?v=n-t05gL_J3k" target="_blank" class="read-btn button-link">
+                    <i class="material-icons">self_improvement</i> Iniciar Yoga
+                </a>
+            </div>
+        </section>
+
+        <section id="estimulacion-section" class="app-screen">
+            <h2>👶 Estimulación y Vínculo</h2>
+            <div class="card">
+                <h3>Comunicación Verbal</h3>
+                <p>Lee el poema del día a tu bebé.</p>
+                <button class="poem-btn"><i class="material-icons">volume_up</i> Leer Poema</button>
+            </div>
+            <div class="card">
+                <h3>Mantra Diario</h3>
+                <p id="daily-mantra">"Mi cuerpo es fuerte y sabio. Paz, Confianza, Amor."</p>
+            </div>
+        </section>
+    </main>
+
+    <nav class="bottom-nav">
+        <a href="#" data-section="diario-section" class="nav-item active-nav">
+            <i class="material-icons">book</i>
+            <span>Diario</span>
+        </a>
+        <a href="#" data-section="actividad-section" class="nav-item">
+            <i class="material-icons">favorite</i>
+            <span>Actividad</span>
+        </a>
+        <a href="#" data-section="estimulacion-section" class="nav-item">
+            <i class="material-icons">extension</i>
+            <span>Estímulo</span>
+        </a>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>

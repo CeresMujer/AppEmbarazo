@@ -1,0 +1,167 @@
+/* Variables de Color */
+:root {
+    --primary-color: #f7a9a8; /* Rosa suave (Bebé) */
+    --secondary-color: #8ab4f8; /* Azul suave */
+    --text-color: #333;
+    --bg-color: #fff8f8; /* Fondo muy claro */
+    --card-bg: #ffffff;
+    --shadow-light: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+/* Header (Encabezado Fijo) */
+header {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 20px;
+    text-align: center;
+    box-shadow: var(--shadow-light);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+#app-title {
+    margin: 0 0 5px 0;
+    font-size: 1.8em;
+}
+
+#current-date {
+    margin: 0;
+    font-size: 0.9em;
+    opacity: 0.9;
+}
+
+/* Contenedor Principal */
+#app-container {
+    /* *** SOLUCIÓN CLAVE: Este relleno empuja el contenido hacia arriba, 
+       haciendo visibles los botones sobre la barra inferior fija de 60px. *** */
+    padding: 20px 15px 80px 15px; 
+}
+
+/* Secciones de la Aplicación */
+.app-screen {
+    display: none;
+    animation: fadeIn 0.5s ease-out;
+}
+
+.app-screen.active {
+    display: block;
+}
+
+/* Componentes Comunes */
+h2 {
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 10px;
+    margin-top: 0;
+    font-size: 1.5em;
+}
+
+.card {
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 15px;
+    box-shadow: var(--shadow-light);
+}
+
+.card h3 {
+    color: var(--secondary-color);
+    margin-top: 0;
+    font-size: 1.1em;
+}
+
+textarea {
+    width: 95%;
+    min-height: 100px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    resize: vertical;
+    font-size: 1em;
+}
+
+/* Estilos consolidados para BUTTON y ANCHOR (enlaces) */
+button, .button-link {
+    background-color: var(--secondary-color);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: background-color 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* Estilos específicos para enlaces que actúan como botones */
+    text-decoration: none; 
+    width: fit-content; /* Se ajusta al tamaño del texto/icono */
+}
+
+button:hover, .button-link:hover {
+    background-color: #6a9ce7;
+}
+
+button i, .button-link i {
+    margin-right: 5px;
+}
+
+.nota-guardado {
+    text-align: center;
+    color: green;
+    margin-top: 10px;
+    font-weight: bold;
+    display: none; /* Oculto por defecto */
+}
+
+/* Navegación Inferior */
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 60px; /* Altura de referencia */
+    background-color: var(--card-bg);
+    box-shadow: 0 -4px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    z-index: 20;
+}
+
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: #999;
+    font-size: 0.75em;
+    padding: 5px;
+}
+
+.nav-item i {
+    font-size: 1.5em;
+    transition: color 0.3s;
+}
+
+.nav-item.active-nav {
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+/* Animación */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
